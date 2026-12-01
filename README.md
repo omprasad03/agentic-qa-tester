@@ -1,0 +1,1 @@
+![Playwright Tests](https://github.com/omprasad03/agentic-qa-tester/actions/workflows/playwright.yml/badge.svg)
