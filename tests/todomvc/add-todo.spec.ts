@@ -12,8 +12,8 @@ test.describe('Todo management and filters', () => {
     await todoInput.fill('Buy milk');
     await todoInput.press('Enter');
 
-    await expect(page.getByTestId('todo-name')).toHaveText('Buy milk');
-    await expect(page.getByTestId('todo-count')).toHaveText('9 items left');
+    await expect(page.getByTestId('todo-title')).toHaveText('Buy milk');
+    await expect(page.getByTestId('todo-count')).toHaveText('1 item left');
     await expect(todoInput).toBeEmpty();
   });
 });
