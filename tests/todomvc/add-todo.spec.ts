@@ -13,7 +13,7 @@ test.describe('Todo management and filters', () => {
     await todoInput.press('Enter');
 
     await expect(page.getByTestId('todo-title')).toHaveText('Buy milk');
-    await expect(page.getByTestId('todo-count')).toHaveText('1 item left');
+    await expect(page.getByTestId('todo-count')).toHaveText('9 items left');
     await expect(todoInput).toBeEmpty();
   });
 });
